@@ -1,1 +1,1 @@
-Welcome to the scaffold-eth wiki!
+Welcome to Scaffold-Eth!
